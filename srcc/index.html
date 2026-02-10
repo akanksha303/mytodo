@@ -1,1 +1,56 @@
 <!--MAKE YOUR WORK EASY-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Dashboard</title>
+</head>
+<body>
+
+    <div class = "dashboard"> 
+
+        <!--header-->
+        <header class = "dash">
+            <h1> Dashboard</h1>
+        </header>
+
+        <!-- Main layout-->
+         <div class = "layout">
+            <!--sidebar-->
+            <aside class = "sidebar">
+                <ul>
+                     <li><button data-section="links">Links</button></li>
+                     <li><button data-section="notes">Notes</button></li>
+                     <li><button data-section="calendar">Calendar</button></li>
+                     <li><button data-section="mail">Mail</button></li>
+                </ul>
+            </aside>
+
+            <!--main content0-->
+            <main class= "content">
+                 <section id="links" class="content-section">Links content</section>
+                 <section id="notes" class="content-section">Notes content</section>
+                 <section id="calendar" class="content-section">Calendar content</section>
+                 <section id="mail" class="content-section">Mail content</section>
+            </main>
+         </div>
+    </div>
+
+
+
+    <!--link section-->
+
+    <section id="links" class = " content-section">
+        <h2> Quick links</h2>
+         <ul class="links-list">
+    <li><a href="https://github.com" target="_blank">GitHub</a></li>
+    <li><a href="https://mail.google.com" target="_blank">Gmail</a></li>
+    <li><a href="https://chat.openai.com" target="_blank">ChatGPT</a></li>
+    <li><a href="https://developer.mozilla.org" target="_blank">MDN Docs</a></li>
+  </ul>
+
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
